@@ -8,6 +8,7 @@ PewterCity_Gym_EventScript_Brock::
 	goto_if_unset FLAG_DEFEATED_BROCK, PewterCity_Gym_EventScript_BrockFirstBattle
 	goto_if_unset FLAG_SYS_GAME_CLEAR, PewterCity_Gym_EventScript_BrockPostBattle
 	goto_if_unset FLAG_SYS_CAN_LINK_WITH_RS, PewterCity_Gym_EventScript_BrockPostBattle
+	goto_if_unset FLAG_SPOKE_TO_FUJI, PewterCity_Gym_EventScript_BrockPostBattle
 	goto_if_unset FLAG_REMATCH_BROCK, PewterCity_Gym_EventScript_BrockRematchOffer
 	goto PewterCity_Gym_EventScript_BrockPostRematchBattle	
 	

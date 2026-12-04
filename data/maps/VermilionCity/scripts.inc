@@ -202,6 +202,7 @@ VermilionCity_EventScript_FujiSpeech::
 	removeobject LOCALID_FUJI_VERMILLION
 	removeobject LOCALID_ABRA_VERMILLION
 	setflag FLAG_HIDE_VERMILLION_FUJI
+	setflag FLAG_HIDE_CERULEAN_CAVE_GUARD
 	fadescreenswapbuffers FADE_FROM_WHITE
 	setvar VAR_FUJI_VERMILION_SCENE, 1
 	releaseall

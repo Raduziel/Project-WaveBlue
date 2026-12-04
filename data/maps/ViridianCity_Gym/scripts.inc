@@ -1,14 +1,5 @@
 ViridianCity_Gym_MapScripts::
-	map_script MAP_SCRIPT_ON_TRANSITION, ViridianCity_Gym_OnTransition
 	.byte 0
-
-ViridianCity_Gym_OnTransition::
-	goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, ViridianCity_Gym_EventScript_RevealNorman
-	end
-
-ViridianCity_Gym_EventScript_RevealNorman::
-	clearflag FLAG_HIDE_NORMAN
-	end
 
 ViridianCity_Gym_EventScript_Giovanni::
 	lock

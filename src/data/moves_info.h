@@ -1825,10 +1825,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
             "May cause\n"
             "frostbite."
         #else
-            "Blasts the foe\n"
-            "with an icy beam\n"
-            "that may freeze\n"
-            "it."
+            "Blasts the foe with\n"
+            "an icy beam that\n"
+            "may freeze it."
         #endif
         ),
         .effect = EFFECT_HIT,
@@ -12024,10 +12023,9 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
     {
         .name = COMPOUND_STRING("Nasty Plot"),
         .description = COMPOUND_STRING(
-            "Thinks bad\n"
-            "thoughts to\n"
-            "sharply boost Sp.\n"
-            "Atk."
+            "Thinks bad thoughts\n"
+            "to sharply boost\n"
+            "Sp. Atk."
         ),
         .effect = EFFECT_SPECIAL_ATTACK_UP_2,
         .power = 0,

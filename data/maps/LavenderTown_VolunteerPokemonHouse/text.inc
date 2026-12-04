@@ -87,6 +87,46 @@ LavenderTown_VolunteerPokemonHouse_Text_HasPokeFluteHelpedYou::
     .string "Mr. Fuji: Has my Poké Flute\n"
     .string "helped you?$"
 
+LavenderTown_VolunteerPokemonHouse_Text_FujiCaveFirst::
+	.string "Mr. Fuji: Champion, what are you\n"
+	.string "doing here?\p"
+	.string "The rematches are not ready yet.\p"
+	.string "There is no point discussing it while\n"
+	.string "a graver matter remains.\p"
+	.string "Make haste to Cerulean Cave, it is\n"
+    .string "your duty as Champion.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_FujiAskTurmoil::
+	.string "Mr. Fuji: So, what was that turmoil\n"
+	.string "back in the cave?$"
+
+LavenderTown_VolunteerPokemonHouse_Text_PlayerToldFujiAboutCave::
+	.string "{PLAYER} told Mr. Fuji what happened\n"
+	.string "at Cerulean Cave.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_FujiRematchExplain::
+	.string "Mr. Fuji: Mewtwo…? So it's alive…\p"
+	.string "…\n"
+	.string "What? Never mind that.\p"
+	.string "You wish to discuss the rematches, do\n"
+	.string "you not? Very well.\p"
+	.string "The League is making Double Battles\n"
+	.string "their official format.\p"
+	.string "They have asked the Gym Leaders to\n"
+	.string "test it for them.\p"
+	.string "The Leaders were given leave to go\n"
+	.string "all out, with their finest Pokémon.\p"
+	.string "Even Viridian has a new Leader now,\n"
+	.string "if I have heard correctly.\p"
+	.string "Perhaps you should take part in this\n"
+	.string "test yourself.\p"
+    .string "The Leaders will be eager to measure\n"
+	.string "themselves against you once more.$"
+
+LavenderTown_VolunteerPokemonHouse_Text_FujiRematchDone::
+	.string "Mr. Fuji: Good luck with the\n"
+	.string "rematches.$"
+
 LavenderTown_VolunteerPokemonHouse_Text_GrandPrizeDrawingClipped::
     .string "Pokémon Fan Magazine\n"
     .string "Monthly Grand Prize Drawing!\p"

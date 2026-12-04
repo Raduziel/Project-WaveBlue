@@ -343,7 +343,7 @@
 #define FLAG_BOUGHT_TM148                                0x145
 #define FLAG_BOUGHT_TM149                                0x146
 #define FLAG_BOUGHT_TM150                                0x147
-#define FLAG_0x148                                       0x148
+#define FLAG_SPOKE_TO_FUJI                               0x148
 #define FLAG_0x149                                       0x149
 #define FLAG_0x14A                                       0x14A
 #define FLAG_0x14B                                       0x14B

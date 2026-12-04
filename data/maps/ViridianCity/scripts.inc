@@ -81,7 +81,7 @@ ViridianCity_EventScript_Boy::
 ViridianCity_EventScript_OldMan::
     lock
     faceplayer
-    goto_if_set FLAG_SYS_CAN_LINK_WITH_RS, ViridianCity_EventScript_OldManGymUnderIntervention
+    goto_if_set FLAG_SPOKE_TO_FUJI, ViridianCity_EventScript_OldManGymUnderIntervention
     goto_if_eq VAR_MAP_SCENE_VIRIDIAN_CITY_GYM_DOOR, 1, ViridianCity_EventScript_OldManGymLeaderReturned
     msgbox ViridianCity_Text_GymClosedWonderWhoLeaderIs
     closemessage
